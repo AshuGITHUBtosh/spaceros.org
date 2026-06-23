@@ -47,10 +47,12 @@ ARTICLE_PATHS = ['blog/en']
 # Add some extra files
 STATIC_PATHS = [
   'images',
-  'extra/stork.css'
+  'extra/stork.css',
+  'favicon.ico'
 ]
 EXTRA_PATH_METADATA = {
-  'extra/stork.css': {'path': 'theme/css/stork.css'}
+  'extra/stork.css': {'path': 'theme/css/stork.css'},
+  'favicon.ico': {'path': 'favicon.ico'}
 }
 
 # Logo path, needs to be stored in PATH Setting
